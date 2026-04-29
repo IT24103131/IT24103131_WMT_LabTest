@@ -22,6 +22,11 @@ const itemSchema = new mongoose.Schema(
       required: [true, "Description is required"],
       trim: true,
     },
+    discount: {
+      type: Number,
+      required: [true, "Discount is required"],
+      min: [0, "Discount cannot be negative"],
+    },
     imageUrl: {
       type: String,
       default: "",
